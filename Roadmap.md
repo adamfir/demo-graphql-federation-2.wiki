@@ -1,0 +1,11 @@
+# Roadmap for this repository
+
+- [x] Implement GraphQL gateway using Apollo Federation 2
+- [x] Implement subgraph example (users and profiles)
+- [x] Supergraph local composition using rover cli
+- [x] Split GraphQL schema using static .graphql file
+- [x] Separate query, mutation, and type resolver implementation with its own directory
+- [] Create `@auth` directive using GraphQL-tools
+- [] Use context to distribute auth information
+
+If anyone came up with some idea, feel free to tell me.
