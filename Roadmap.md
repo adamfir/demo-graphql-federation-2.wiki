@@ -5,7 +5,7 @@
 - [x] Supergraph local composition using rover cli
 - [x] Split GraphQL schema using static .graphql file
 - [x] Separate query, mutation, and type resolver implementation with its own directory
-- [ ] Create `@auth` directive using GraphQL-tools
+- [x] Create `@auth` directive using GraphQL-tools
 - [x] Use context to distribute auth information
 - [ ] Implement unit test
 
