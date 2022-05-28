@@ -6,7 +6,7 @@
 - [x] Split GraphQL schema using static .graphql file
 - [x] Separate query, mutation, and type resolver implementation with its own directory
 - [ ] Create `@auth` directive using GraphQL-tools
-- [ ] Use context to distribute auth information
+- [x] Use context to distribute auth information
 - [ ] Implement unit test
 
 If anyone came up with some idea, feel free to tell me.
