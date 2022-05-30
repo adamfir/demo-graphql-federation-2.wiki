@@ -8,5 +8,6 @@
 - [x] Create `@auth` directive using GraphQL-tools
 - [x] Use context to distribute auth information
 - [ ] Implement unit test
+- [ ] Implement dataloader
 
 If anyone came up with some idea, feel free to tell me.
