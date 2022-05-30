@@ -10,4 +10,8 @@
 - [ ] Implement unit test
 - [ ] Implement dataloader
 
+Bonus:
+- [ ] Use another programming language as a subgraph service (example: golang with gql-gen library)
+- [ ] provide custom directive as npm package
+
 If anyone came up with some idea, feel free to tell me.
